@@ -6,6 +6,8 @@
 [![HACS: Custom repository](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://hacs.xyz/docs/faq/custom_repositories/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+[![Buy me a coffee](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ialias)
+
 🇮🇹 [Leggi in italiano](README.it.md)
 
 No account, no API, no website to scrape: every date is calculated locally, so the integration keeps working even when a government portal changes or goes down.

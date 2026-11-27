@@ -6,6 +6,8 @@
 [![HACS: Custom repository](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://hacs.xyz/docs/faq/custom_repositories/)
 [![Licenza: MIT](https://img.shields.io/badge/licenza-MIT-blue.svg)](LICENSE)
 
+[![Offrimi un caffè](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ialias)
+
 🇬🇧 [Read in English](README.md)
 
 Nessun account, nessuna API, nessun sito da leggere: le date si calcolano in locale, quindi l'integrazione non smette di funzionare quando un portale della pubblica amministrazione cambia o va giù.
