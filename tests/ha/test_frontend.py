@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import json
+from pathlib import Path
 from unittest.mock import patch
 
 from pytest_homeassistant_custom_component.typing import ClientSessionGenerator
@@ -31,7 +33,9 @@ async def test_modulo_aggiunto_al_frontend_con_la_versione(hass: HomeAssistant) 
     with patch("custom_components.scadenze._aggiungi_modulo_frontend") as aggiungi:
         await configura(hass, crea_voce_veicolo())
 
-    aggiungi.assert_called_once_with(hass, "/scadenze_static/scadenze-card.js?v=0.3.0")
+    manifest = Path(__file__).parents[2] / "custom_components/scadenze/manifest.json"
+    versione = json.loads(manifest.read_text("utf-8"))["version"]
+    aggiungi.assert_called_once_with(hass, f"/scadenze_static/scadenze-card.js?v={versione}")
 
 
 async def test_senza_frontend_nessun_modulo(hass: HomeAssistant) -> None:
