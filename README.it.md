@@ -3,7 +3,7 @@
 **Revisione, bollo, patente, caldaia: le scadenze di tutti i giorni dentro Home Assistant, calcolate con le regole italiane e ricordate in tempo.**
 
 [![Validate](https://github.com/iAlias/RenewalAndDeadlineAlert/actions/workflows/validate.yml/badge.svg)](https://github.com/iAlias/RenewalAndDeadlineAlert/actions/workflows/validate.yml)
-[![HACS: Custom repository](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://hacs.xyz/docs/faq/custom_repositories/)
+[![Home Assistant Marketplace](https://img.shields.io/badge/Marketplace-default-41BDF5)](https://www.home-assistant.io/)
 [![Licenza: MIT](https://img.shields.io/badge/licenza-MIT-blue.svg)](LICENSE)
 
 [![Offrimi un caffè](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ialias)
@@ -44,14 +44,14 @@ Home Assistant **2026.8** o successivo.
 
 ## Installazione
 
-### Via HACS (consigliato)
+### Dal Marketplace di Home Assistant (consigliato)
 
-Questa integrazione non è ancora nello store predefinito di HACS; aggiungila come repository personalizzato:
-
-1. HACS → Integrazioni → menu ⋮ → **Repository personalizzati**
-2. Aggiungi `https://github.com/iAlias/RenewalAndDeadlineAlert` con categoria **Integration**
-3. Installa, poi riavvia Home Assistant
+1. Apri **Impostazioni → Marketplace**.
+2. Cerca **Renewal & Deadline Alert (Home, Car, Health)** e premi **Installa**.
+3. Riavvia Home Assistant se richiesto.
 4. **Impostazioni → Dispositivi e servizi → Aggiungi integrazione → Renewal & Deadline Alert (Home, Car, Health)**
+
+Con Home Assistant 2026.10 o precedenti si usa HACS.
 
 ### Manualmente
 

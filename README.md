@@ -3,7 +3,7 @@
 **Vehicle inspections, road tax, driving licence, boiler maintenance: everyday Italian deadlines tracked inside Home Assistant, calculated from the actual rules and never missed.**
 
 [![Validate](https://github.com/iAlias/RenewalAndDeadlineAlert/actions/workflows/validate.yml/badge.svg)](https://github.com/iAlias/RenewalAndDeadlineAlert/actions/workflows/validate.yml)
-[![HACS: Custom repository](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://hacs.xyz/docs/faq/custom_repositories/)
+[![Home Assistant Marketplace](https://img.shields.io/badge/Marketplace-default-41BDF5)](https://www.home-assistant.io/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 [![Buy me a coffee](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ialias)
@@ -44,14 +44,14 @@ Home Assistant **2026.8** or later.
 
 ## Installation
 
-### Via HACS (recommended)
+### From the Home Assistant Marketplace (recommended)
 
-This integration is not yet in the HACS default store; add it as a custom repository:
-
-1. HACS → Integrations → ⋮ menu → **Custom repositories**
-2. Add `https://github.com/iAlias/RenewalAndDeadlineAlert` with category **Integration**
-3. Install it, then restart Home Assistant
+1. Open **Settings → Marketplace**.
+2. Search for **Renewal & Deadline Alert (Home, Car, Health)** and select **Install**.
+3. Restart Home Assistant if asked.
 4. **Settings → Devices & services → Add integration → Renewal & Deadline Alert (Home, Car, Health)**
+
+On Home Assistant 2026.10 or older, use HACS instead.
 
 ### Manually
 
